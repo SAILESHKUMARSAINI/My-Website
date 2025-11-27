@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sequence Diagram - UML Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/" class="nav-brand">UML Guide</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/usecase">Use Case</a></li>
+            <li><a href="/activity">Activity</a></li>
+            <li><a href="/classdiagram">Class</a></li>
+            <li><a href="/sequence">Sequence</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div class="container">
+                <h2>Sequence Diagram</h2>
+                <p>A Sequence Diagram is a behavioral UML diagram that shows how objects interact with each other over time. It captures the sequence of messages exchanged between objects to accomplish a specific task or scenario.</p>
+                <p>Sequence Diagrams emphasize the time-ordering of messages and are particularly useful for understanding complex interactions, designing APIs, and documenting real-time systems. They help developers visualize the flow of control and data between components.</p>
+                <p>These diagrams are essential for detailed design work, helping teams understand not just what happens, but when and in what order it happens, making them invaluable for debugging and optimization.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>UML Notations</h2>
+                <div class="notations-grid">
+                    <div class="notation-card">
+                        <h4>Actor/Object</h4>
+                        <p>Shown at the top as a rectangle (for objects) or stick figure (for actors). Represents participants in the interaction.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Lifeline</h4>
+                        <p>A vertical dashed line extending downward from each object. Represents the object's existence over a period of time.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Activation Bar</h4>
+                        <p>A thin rectangle on a lifeline. Shows when an object is active or performing an operation during the interaction.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Synchronous Message</h4>
+                        <p>A solid arrow with filled arrowhead. Represents a call that waits for a response before continuing.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Return Message</h4>
+                        <p>A dashed arrow pointing back to the caller. Shows the return value or control flow back to the calling object.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Asynchronous Message</h4>
+                        <p>A solid arrow with open arrowhead. Represents a call that doesn't wait for a response (fire and forget).</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Self Message</h4>
+                        <p>An arrow that loops back to the same lifeline. Represents an object calling its own method.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Create Message</h4>
+                        <p>A dashed arrow with «create» stereotype pointing to an object. Shows object instantiation.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Destroy Message</h4>
+                        <p>An arrow pointing to an X mark at the end of a lifeline. Indicates when an object is destroyed or removed.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Alternative Frame (alt)</h4>
+                        <p>A rectangle with "alt" label containing conditional branches. Shows if-then-else logic with guard conditions.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Loop Frame</h4>
+                        <p>A rectangle with "loop" label. Indicates repeated execution of messages based on a condition.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>Example Diagram</h2>
+                <div class="example-container">
+                    <div class="diagram-image-box">
+                        <img src="{{ url_for('static', filename='images/sequence_diagram.jpeg') }}" alt="Sequence Diagram Example" class="diagram-image">
+                    </div>
+                    <p class="diagram-caption">Example: Smart Waste Management sequence showing interactions between User, ESP32, Sensors, Servo Motor, Cloud Server, and Admin</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 UML Guide. Educational Resource for Software Engineering</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

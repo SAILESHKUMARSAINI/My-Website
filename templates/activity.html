@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Diagram - UML Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/" class="nav-brand">UML Guide</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/usecase">Use Case</a></li>
+            <li><a href="/activity">Activity</a></li>
+            <li><a href="/classdiagram">Class</a></li>
+            <li><a href="/sequence">Sequence</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div class="container">
+                <h2>Activity Diagram</h2>
+                <p>An Activity Diagram is a behavioral UML diagram that illustrates the flow of activities, actions, and decisions in a system or process. It's essentially a sophisticated flowchart that shows the sequence of activities from start to finish.</p>
+                <p>Activity Diagrams are excellent for modeling business workflows, describing the steps of use cases, and visualizing parallel processing. They help identify bottlenecks, redundancies, and opportunities for process improvement.</p>
+                <p>These diagrams are particularly useful for documenting complex procedures, understanding system behavior, and communicating process flows to both technical and business stakeholders.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>UML Notations</h2>
+                <div class="notations-grid">
+                    <div class="notation-card">
+                        <h4>Initial Node</h4>
+                        <p>Represented by a filled black circle. Marks the starting point of the activity flow.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Activity/Action</h4>
+                        <p>Shown as a rounded rectangle. Represents a single step or task in the workflow.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Control Flow</h4>
+                        <p>A solid arrow connecting activities. Shows the direction and sequence of execution from one activity to another.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Decision Node</h4>
+                        <p>Depicted as a diamond. Represents a conditional branch where the flow splits based on a Boolean condition.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Merge Node</h4>
+                        <p>Also a diamond shape. Combines multiple flows back into a single flow after decision branches.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Fork Node</h4>
+                        <p>A thick horizontal or vertical bar. Splits the flow into multiple concurrent (parallel) activities.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Join Node</h4>
+                        <p>Another thick bar. Synchronizes multiple parallel flows back into a single flow.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Activity Final Node</h4>
+                        <p>A filled black circle inside a larger circle (bullseye). Indicates the end of all activities in the diagram.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Swimlane</h4>
+                        <p>Vertical or horizontal partitions that organize activities by responsible party (person, department, or system).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>Example Diagram</h2>
+                <div class="example-container">
+                    <div class="diagram-image-box">
+                        <img src="{{ url_for('static', filename='images/activity_diagram.jpeg') }}" alt="Activity Diagram Example" class="diagram-image">
+                    </div>
+                    <p class="diagram-caption">Example: Smart Waste Bin workflow showing waste classification and notification process</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 UML Guide. Educational Resource for Software Engineering</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use Case Diagram - UML Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/" class="nav-brand">UML Guide</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/usecase">Use Case</a></li>
+            <li><a href="/activity">Activity</a></li>
+            <li><a href="/classdiagram">Class</a></li>
+            <li><a href="/sequence">Sequence</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div class="container">
+                <h2>Use Case Diagram</h2>
+                <p>A Use Case Diagram is a behavioral UML diagram that shows the interactions between actors (users or external systems) and the system being designed. It represents the functionality provided by the system from a user's perspective.</p>
+                <p>Use Case Diagrams help identify who will use the system and what they will use it for. They are particularly useful during requirements gathering and system analysis phases to communicate system functionality to stakeholders.</p>
+                <p>These diagrams focus on the "what" of a system rather than the "how," making them accessible to both technical and non-technical audiences.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>UML Notations</h2>
+                <div class="notations-grid">
+                    <div class="notation-card">
+                        <h4>Actor</h4>
+                        <p>Represented by a stick figure. An actor is anyone or anything that interacts with the system, such as users, administrators, or external systems.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Use Case</h4>
+                        <p>Shown as an oval or ellipse. Represents a specific functionality or goal that the system provides to actors.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>System Boundary</h4>
+                        <p>A rectangle that contains use cases. It defines the scope of the system and separates the system from external actors.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Association</h4>
+                        <p>A solid line connecting an actor to a use case. Shows which actors can perform which use cases.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Include Relationship</h4>
+                        <p>A dashed arrow with «include» stereotype. Indicates that a use case always includes the functionality of another use case.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Extend Relationship</h4>
+                        <p>A dashed arrow with «extend» stereotype. Shows optional or conditional behavior that extends a base use case.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Generalization</h4>
+                        <p>A solid line with a hollow arrow pointing to the parent. Shows inheritance between actors or use cases.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>Example Diagram</h2>
+                <div class="example-container">
+                    <div class="diagram-image-box">
+                        <img src="{{ url_for('static', filename='images/usecase_diagram.jpeg') }}" alt="Use Case Diagram Example" class="diagram-image">
+                    </div>
+                    <p class="diagram-caption">Example: Smart Waste Management System showing Admin, User, and ESP32 Controller interactions</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 UML Guide. Educational Resource for Software Engineering</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

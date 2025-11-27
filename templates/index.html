@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UML - Unified Modeling Language</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/" class="nav-brand">UML Guide</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/usecase">Use Case</a></li>
+            <li><a href="/activity">Activity</a></li>
+            <li><a href="/classdiagram">Class</a></li>
+            <li><a href="/sequence">Sequence</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <div class="hero-content">
+                <h1>UML – Unified Modeling Language</h1>
+                <p>A visual way to model software systems</p>
+                
+                <div class="cards-grid">
+                    <a href="/usecase" class="card">
+                        <div class="card-icon">👥</div>
+                        <h3>Use Case Diagram</h3>
+                        <p>Model system functionality from user perspective</p>
+                    </a>
+                    
+                    <a href="/activity" class="card">
+                        <div class="card-icon">🔄</div>
+                        <h3>Activity Diagram</h3>
+                        <p>Visualize workflow and business processes</p>
+                    </a>
+                    
+                    <a href="/classdiagram" class="card">
+                        <div class="card-icon">📦</div>
+                        <h3>Class Diagram</h3>
+                        <p>Show structure and relationships of classes</p>
+                    </a>
+                    
+                    <a href="/sequence" class="card">
+                        <div class="card-icon">⏱️</div>
+                        <h3>Sequence Diagram</h3>
+                        <p>Illustrate object interactions over time</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 UML Guide. Educational Resource for Software Engineering</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

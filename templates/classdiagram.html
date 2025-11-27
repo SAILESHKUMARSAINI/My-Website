@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Diagram - UML Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/" class="nav-brand">UML Guide</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/usecase">Use Case</a></li>
+            <li><a href="/activity">Activity</a></li>
+            <li><a href="/classdiagram">Class</a></li>
+            <li><a href="/sequence">Sequence</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div class="container">
+                <h2>Class Diagram</h2>
+                <p>A Class Diagram is a structural UML diagram that shows the static structure of a system by displaying classes, their attributes, methods, and the relationships between them. It's the most common diagram type in object-oriented programming.</p>
+                <p>Class Diagrams serve as the blueprint for system architecture, helping developers understand how different components interact. They are essential for database design, API development, and overall system architecture planning.</p>
+                <p>These diagrams represent the building blocks of object-oriented systems and are used throughout the software development lifecycle, from initial design to implementation and maintenance.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>UML Notations</h2>
+                <div class="notations-grid">
+                    <div class="notation-card">
+                        <h4>Class</h4>
+                        <p>A rectangle divided into three sections: class name (top), attributes/properties (middle), and methods/operations (bottom).</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Association</h4>
+                        <p>A solid line connecting two classes. Represents a relationship where objects of one class are connected to objects of another.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Multiplicity</h4>
+                        <p>Numbers or ranges (0..1, 1, *, 1..*) placed on association ends. Indicates how many instances can participate in the relationship.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Inheritance (Generalization)</h4>
+                        <p>A solid line with a hollow arrow pointing to the parent class. Shows an "is-a" relationship where child inherits from parent.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Composition</h4>
+                        <p>A solid line with a filled diamond at the container end. Strong "has-a" relationship where parts cannot exist without the whole.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Aggregation</h4>
+                        <p>A solid line with a hollow diamond at the container end. Weak "has-a" relationship where parts can exist independently.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Dependency</h4>
+                        <p>A dashed arrow pointing from dependent to independent class. Shows that one class uses or depends on another.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Visibility Modifiers</h4>
+                        <p>Symbols before attributes/methods: + (public), - (private), # (protected), ~ (package). Controls access levels.</p>
+                    </div>
+                    
+                    <div class="notation-card">
+                        <h4>Abstract Class/Method</h4>
+                        <p>Class or method name written in italics. Cannot be instantiated directly; must be inherited and implemented.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>Example Diagram</h2>
+                <div class="example-container">
+                    <div class="diagram-image-box">
+                        <img src="{{ url_for('static', filename='images/class_diagram.jpeg') }}" alt="Class Diagram Example" class="diagram-image">
+                    </div>
+                    <p class="diagram-caption">Example: Smart Waste Management System showing ESP32 Microcontroller, Sensors, Bin, and Notification classes</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 UML Guide. Educational Resource for Software Engineering</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
